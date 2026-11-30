@@ -6,7 +6,7 @@ using namespace std;
 
 
 Engine::Engine() {
-    VideoMode vm = VideoMode::getDesktopMode();
+    VideoMode vm = VideoMode::getDesktopMode();/nerhnoorinimepomeho  koiner
     m_Window.create(vm, "Particle Fireworks + falling");
 }
 void Engine::run() {
